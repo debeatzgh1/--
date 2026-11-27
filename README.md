@@ -1260,11 +1260,11 @@ Welcome to **[DeBeatzGH](https://debeatzgh.wordpress.com/)** — your go-to hub 
 
 This platform is built to help **students, creators, startups, and professionals** unlock the power of AI, monetize their skills, and thrive in today’s digital economy.  
 
-### ✨ What You’ll Find  
-- 💡 Explore **AI prompts, tools, and hacks**  
-- 📈 Discover **side hustle strategies & online income ideas**  
-- ✍️ Access **blogging & digital business guides**  
-- 🚀 Stay ahead with **regular updates and fresh insights**  
+✨ What You’ll Find  
+- 💡 Explore AI prompts, tools, and hacks  
+- 📈 Discover side hustle strategies & online income ideas  
+- ✍️ Access blogging & digital business guides  
+- 🚀 Stay ahead with regular updates and fresh insights  
 
 ---
 
